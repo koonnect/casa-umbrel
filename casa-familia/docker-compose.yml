@@ -7,7 +7,7 @@ services:
       APP_PORT: 7780
 
   server:
-    image: ghcr.io/koonnect/casa:1.0.0@sha256:40b52b8674837af38536e63afb38f962641cfa4179d35e72c44c5817090e7bb8
+    image: ghcr.io/koonnect/casa:1.1.0@sha256:8d4cea0262ac650762a5b57aa0a26f78c089beeca74c32f0cc9d66bc133e3118
     user: "1000:1000"
     init: true
     restart: on-failure
@@ -20,3 +20,7 @@ services:
       # O gateway do Umbrel fica à frente: pede o login e junta cabeçalhos de proxy.
       BURROW_TRUST_PROXY: "1"
       BURROW_WALL_NETS: 127.0.0.1,::1,private
+      # Por onde o Murmur chega à Casa, dentro da rede do Umbrel.
+      CASA_MCP_URL: http://casa-familia_server_1:7780/api/panel/m/casa/mcp
+      # Mostra o botão para voltar ao Umbrel.
+      CASA_UMBREL: "1"

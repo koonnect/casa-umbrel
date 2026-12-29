@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Casa
-version: "1.0.0"
+version: "1.1.0"
 tagline: O calendário da família na parede
 icon: https://raw.githubusercontent.com/koonnect/casa-umbrel/main/casa-familia/icone.png
 description: >-
@@ -15,7 +15,13 @@ description: >-
   Liga-se a um calendário partilhado do iCloud, nos dois sentidos, em
   Definições. É precisa uma palavra-passe específica de app criada em
   account.apple.com.
-releaseNotes: ""
+releaseNotes: >-
+  Um agente do Murmur já pode ver e mudar o calendário e as listas. Cria a chave
+  em Definições, Assistente (Murmur).
+
+
+  Há modo escuro, que se muda em Definições, Aspeto, e um botão para voltar ao
+  Umbrel. Um evento que passa da meia-noite já mostra a hora certa no dia seguinte.
 developer: Casa
 website: https://github.com/theNetworkChuck/the-burrow
 dependencies: []
