@@ -1,0 +1,22 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: casa-familia_server_1
+      APP_PORT: 7780
+
+  server:
+    image: ghcr.io/koonnect/casa:1.0.0@sha256:40b52b8674837af38536e63afb38f962641cfa4179d35e72c44c5817090e7bb8
+    user: "1000:1000"
+    init: true
+    restart: on-failure
+    stop_grace_period: 30s
+    volumes:
+      - ${APP_DATA_DIR}/data/app:/app/var
+    environment:
+      BURROW_TZ: Europe/Lisbon
+      BURROW_DEMO_MODE: "off"
+      # O gateway do Umbrel fica à frente: pede o login e junta cabeçalhos de proxy.
+      BURROW_TRUST_PROXY: "1"
+      BURROW_WALL_NETS: 127.0.0.1,::1,private

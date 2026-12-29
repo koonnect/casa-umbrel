@@ -1,0 +1,30 @@
+manifestVersion: 1
+id: casa-familia
+storage:
+  dataRoot: data
+category: files
+name: Casa
+version: "1.0.0"
+tagline: O calendário da família na parede
+icon: https://raw.githubusercontent.com/koonnect/casa-umbrel/main/casa-familia/icone.png
+description: >-
+  Calendário da família para um tablet na parede: semana com uma cor por pessoa,
+  tarefas com estrelas e prémios, listas, refeições e fotografias em descanso.
+
+
+  Liga-se a um calendário partilhado do iCloud, nos dois sentidos, em
+  Definições. É precisa uma palavra-passe específica de app criada em
+  account.apple.com.
+releaseNotes: ""
+developer: Casa
+website: https://github.com/theNetworkChuck/the-burrow
+dependencies: []
+repo: https://github.com/theNetworkChuck/the-burrow
+support: https://github.com/theNetworkChuck/the-burrow
+port: 7780
+gallery: []
+path: "/casa"
+defaultUsername: ""
+defaultPassword: ""
+submitter: Casa
+submission: https://github.com/theNetworkChuck/the-burrow
